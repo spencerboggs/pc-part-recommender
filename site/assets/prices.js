@@ -1,7 +1,7 @@
 window.PCPriceData = {
   "source": "Newegg via ComponentPrices",
   "sourceUrl": "https://componentprices.com/",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "prices": {
     "rtx-5090": 6999.99,
     "rtx-5080": 1999.99,
